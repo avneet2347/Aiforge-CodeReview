@@ -3,14 +3,12 @@ import { Button } from "@/components/ui/button";
 
 const HeroSection = () => {
   return (
-    <section className="relative min-h-screen flex items-center justify-center overflow-hidden px-6">
-      {/* Background grid */}
+    <section id="hero" className="relative min-h-screen flex items-center justify-center overflow-hidden px-6 pt-16">
       <div className="absolute inset-0 bg-[linear-gradient(hsl(var(--border)/0.3)_1px,transparent_1px),linear-gradient(90deg,hsl(var(--border)/0.3)_1px,transparent_1px)] bg-[size:60px_60px]" />
-      {/* Glow orbs */}
       <div className="absolute top-1/4 left-1/3 w-96 h-96 bg-primary/10 rounded-full blur-[120px]" />
       <div className="absolute bottom-1/3 right-1/4 w-72 h-72 bg-accent/10 rounded-full blur-[100px]" />
 
-      <div className="relative z-10 max-w-5xl mx-auto text-center">
+      <div className="relative z-10 max-w-5xl mx-auto text-center animate-fade-in">
         <div className="inline-flex items-center gap-2 px-4 py-2 rounded-full border border-primary/30 bg-primary/5 mb-8">
           <Shield className="w-4 h-4 text-primary" />
           <span className="text-sm text-primary font-medium code-text">Automated Code Defence</span>
@@ -36,7 +34,6 @@ const HeroSection = () => {
           </Button>
         </div>
 
-        {/* Stats bar */}
         <div className="mt-20 grid grid-cols-2 md:grid-cols-4 gap-6 max-w-3xl mx-auto">
           {[
             { value: "70%", label: "Review Time Saved" },
